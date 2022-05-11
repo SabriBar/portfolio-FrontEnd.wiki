@@ -5,8 +5,8 @@ La idea básica es simular un escritorio de PC similar al antiguo Windows95, don
 
 Con respecto al Header, tanto la sección de login como el logo del #ArgentinaPrograma también aparentarán ser íconos del escritorio. El banner será un mensaje de bienvenida para quien acceda con una tipografá retro que se podrá leer en una ventana ya abierta predeterminadamente. La misma dirá:
                                                            
-                                                              **_ "Hello World_**                                                               
-                                                        **_Bienvenido a mi portfolio..."_** 
+                                                                `_**"Hello World                                                              **_`
+                                                          `_**Bienvenido a mi portfolio..."**_` 
 
 
 
